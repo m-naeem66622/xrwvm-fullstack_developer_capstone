@@ -22,7 +22,7 @@ MIDDLEWARE = [
 ROOT_URLCONF = 'djangoproj.urls'
 TEMPLATES = [{
     'BACKEND': 'django.template.backends.django.DjangoTemplates',
-    'DIRS': [BASE_DIR / 'frontend' / 'static'],
+    'DIRS': [BASE_DIR / 'frontend' / 'build', BASE_DIR / 'frontend' / 'static'],
     'APP_DIRS': True,
     'OPTIONS': {'context_processors': [
         'django.template.context_processors.debug', 'django.template.context_processors.request',
@@ -43,7 +43,10 @@ USE_I18N = True
 USE_TZ = True
 STATIC_URL = '/static/'
 STATIC_ROOT = BASE_DIR / 'static'
-STATICFILES_DIRS = [BASE_DIR / 'frontend' / 'static']
+STATICFILES_DIRS = [
+    BASE_DIR / 'frontend' / 'static',
+    BASE_DIR / 'frontend' / 'build' / 'static',
+]
 MEDIA_ROOT = STATIC_ROOT / 'media'
 MEDIA_URL = '/media/'
 DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
