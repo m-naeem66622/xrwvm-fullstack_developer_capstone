@@ -1,35 +1,25 @@
-from flask import Flask
+from flask import Flask, jsonify
 from nltk.sentiment import SentimentIntensityAnalyzer
-import json
-app = Flask("Sentiment Analyzer")
+from urllib.parse import unquote
+import os
 
+app = Flask('Sentiment Analyzer')
 sia = SentimentIntensityAnalyzer()
-
 
 @app.get('/')
 def home():
-    return "Welcome to the Sentiment Analyzer. \
-    Use /analyze/text to get the sentiment"
+    return 'Welcome to the Sentiment Analyzer. Use /analyze/text to get the sentiment'
 
-
-@app.get('/analyze/<input_txt>')
+@app.get('/analyze/<path:input_txt>')
 def analyze_sentiment(input_txt):
+    scores = sia.polarity_scores(unquote(input_txt))
+    pos, neg, neu = float(scores['pos']), float(scores['neg']), float(scores['neu'])
+    sentiment = 'positive'
+    if neg > pos and neg > neu:
+        sentiment = 'negative'
+    elif neu > neg and neu > pos:
+        sentiment = 'neutral'
+    return jsonify({'sentiment': sentiment, 'scores': scores})
 
-    scores = sia.polarity_scores(input_txt)
-    print(scores)
-    pos = float(scores['pos'])
-    neg = float(scores['neg'])
-    neu = float(scores['neu'])
-    res = "positive"
-    print("pos neg nue ", pos, neg, neu)
-    if (neg > pos and neg > neu):
-        res = "negative"
-    elif (neu > neg and neu > pos):
-        res = "neutral"
-    res = json.dumps({"sentiment": res})
-    print(res)
-    return res
-
-
-if __name__ == "__main__":
-    app.run(debug=True)
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=int(os.getenv('PORT', '5050')))

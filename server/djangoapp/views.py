@@ -1,65 +1,96 @@
-# Uncomment the required imports before adding the code
-
-# from django.shortcuts import render
-# from django.http import HttpResponseRedirect, HttpResponse
-# from django.contrib.auth.models import User
-# from django.shortcuts import get_object_or_404, render, redirect
-# from django.contrib.auth import logout
-# from django.contrib import messages
-# from datetime import datetime
-
-from django.http import JsonResponse
-from django.contrib.auth import login, authenticate
-import logging
 import json
+import logging
+from django.http import JsonResponse
+from django.contrib.auth import login, authenticate, logout
+from django.contrib.auth.models import User
 from django.views.decorators.csrf import csrf_exempt
-# from .populate import initiate
+from django.views.decorators.http import require_GET, require_POST
+from django.shortcuts import render
+from .models import CarMake, CarModel
+from . import restapis
 
-
-# Get an instance of a logger
 logger = logging.getLogger(__name__)
 
+def _body(request):
+    try:
+        return json.loads(request.body.decode('utf-8') or '{}')
+    except (ValueError, UnicodeDecodeError):
+        return {}
 
-# Create your views here.
-
-# Create a `login_request` view to handle sign in request
 @csrf_exempt
+@require_POST
 def login_user(request):
-    # Get username and password from request.POST dictionary
-    data = json.loads(request.body)
-    username = data['userName']
-    password = data['password']
-    # Try to check if provide credential can be authenticated
-    user = authenticate(username=username, password=password)
-    data = {"userName": username}
-    if user is not None:
-        # If user is valid, call login method to login current user
-        login(request, user)
-        data = {"userName": username, "status": "Authenticated"}
-    return JsonResponse(data)
+    data = _body(request)
+    username = data.get('userName') or data.get('username') or ''
+    password = data.get('password') or ''
+    user = authenticate(request, username=username, password=password)
+    if user is None:
+        return JsonResponse({'userName': username, 'status': 'Invalid credentials'}, status=401)
+    login(request, user)
+    return JsonResponse({'userName': username, 'status': 'Authenticated'})
 
-# Create a `logout_request` view to handle sign out request
-# def logout_request(request):
-# ...
+@csrf_exempt
+@require_GET
+def logout_request(request):
+    logout(request)
+    return JsonResponse({'status': 'Logged out'})
 
-# Create a `registration` view to handle sign up request
-# @csrf_exempt
-# def registration(request):
-# ...
+@csrf_exempt
+@require_POST
+def registration(request):
+    data = _body(request)
+    username = data.get('username') or data.get('userName')
+    password = data.get('password')
+    email = data.get('email', '')
+    first = data.get('firstName', '')
+    last = data.get('lastName', '')
+    if not username or not password:
+        return JsonResponse({'status': 'error', 'message': 'Username and password are required'}, status=400)
+    if User.objects.filter(username=username).exists():
+        return JsonResponse({'status': 'error', 'message': 'Username already exists'}, status=409)
+    user = User.objects.create_user(username=username, password=password, email=email,
+                                    first_name=first, last_name=last)
+    return JsonResponse({'status': 'success', 'userName': user.username}, status=201)
 
-# # Update the `get_dealerships` view to render the index page with
-# a list of dealerships
-# def get_dealerships(request):
-# ...
+@require_GET
+def get_dealerships(request, state=''):
+    endpoint = 'fetchDealers' if not state or state.lower() == 'all' else f'fetchDealers/{state}'
+    dealers = restapis.get_request(endpoint)
+    if isinstance(dealers, dict) and dealers.get('error'):
+        return JsonResponse({'status': 502, 'error': dealers['error'], 'dealers': []}, status=502)
+    return JsonResponse({'status': 200, 'dealers': dealers})
 
-# Create a `get_dealer_reviews` view to render the reviews of a dealer
-# def get_dealer_reviews(request,dealer_id):
-# ...
+@require_GET
+def get_dealer_details(request, dealer_id):
+    dealer = restapis.get_request(f'fetchDealer/{dealer_id}')
+    if isinstance(dealer, dict) and dealer.get('error'):
+        return JsonResponse({'status': 404, 'error': dealer['error'], 'dealer': []}, status=404)
+    return JsonResponse({'status': 200, 'dealer': [dealer] if dealer else []})
 
-# Create a `get_dealer_details` view to render the dealer details
-# def get_dealer_details(request, dealer_id):
-# ...
+@require_GET
+def get_dealer_reviews(request, dealer_id):
+    reviews = restapis.get_request(f'fetchReviews/dealer/{dealer_id}')
+    if isinstance(reviews, dict) and reviews.get('error'):
+        return JsonResponse({'status': 502, 'error': reviews['error'], 'reviews': []}, status=502)
+    return JsonResponse({'status': 200, 'reviews': reviews})
 
-# Create a `add_review` view to submit a review
-# def add_review(request):
-# ...
+@require_GET
+def get_cars(request):
+    rows = []
+    for make in CarMake.objects.prefetch_related('models').all():
+        for model in make.models.all():
+            rows.append({'CarMake': make.name, 'CarModel': model.name, 'Year': model.year, 'Type': model.type})
+    return JsonResponse({'status': 200, 'CarModels': rows})
+
+@csrf_exempt
+@require_POST
+def add_review(request):
+    data = _body(request)
+    if not all(data.get(k) for k in ('name', 'dealership', 'review', 'purchase_date', 'car_make', 'car_model', 'car_year')):
+        return JsonResponse({'status': 400, 'error': 'All review fields are required'}, status=400)
+    sentiment = restapis.analyze_review_sentiments(data['review']).get('sentiment', 'neutral')
+    data['sentiment'] = sentiment
+    saved = restapis.post_review(data)
+    if isinstance(saved, dict) and saved.get('error'):
+        return JsonResponse({'status': 502, 'error': saved['error']}, status=502)
+    return JsonResponse({'status': 200, 'review': saved, 'sentiment': sentiment})

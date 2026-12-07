@@ -127,3 +127,14 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+# Local development
+server/.venv/
+server/db.sqlite3
+server/static/
+server/djangoapp/.env
+server/frontend/node_modules/
+server/frontend/build/
+.env
+*.pyc
+__pycache__/

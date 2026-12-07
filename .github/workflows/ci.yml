@@ -1,0 +1,29 @@
+name: Capstone CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+      - name: Validate Python syntax
+        run: |
+          python -m compileall -q server/djangoapp server/djangoproj
+      - name: Validate Node syntax
+        run: |
+          node --check server/database/app.js
+      - name: Install frontend dependencies
+        working-directory: server/frontend
+        run: npm ci
+      - name: Build React application
+        working-directory: server/frontend
+        run: npm run build

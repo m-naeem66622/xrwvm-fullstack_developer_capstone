@@ -1,23 +1,17 @@
-version: '3.9'
-
 services:
-  # Mongodb service
   mongo_db:
-    container_name: db_container
-    image: mongo:latest
-    ports:
-      - 27017:27017
-    restart: always
-    volumes:
-      - mongo_data:/data/db
-
-  # Node api service
+    image: mongo:6
+    container_name: dealership-mongo
+    restart: unless-stopped
+    ports: ["27017:27017"]
+    volumes: [mongo_data:/data/db]
   api:
-    image: nodeapp
-    ports:
-      - 3030:3030
-    depends_on: 
-      - mongo_db
-
+    build: .
+    container_name: dealership-api
+    ports: ["3030:3030"]
+    environment:
+      MONGO_URL: mongodb://mongo_db:27017/dealershipsDB
+    depends_on: [mongo_db]
+    restart: unless-stopped
 volumes:
-  mongo_data: {}
+  mongo_data:
