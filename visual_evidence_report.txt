@@ -1,0 +1,5 @@
+Local visual evidence captured: 2026-12-08T01:13:29+05:00
+Application: http://127.0.0.1:8000
+Screenshots: eight distinct PNGs captured from the rendered local application.
+GitHub Actions run 47904120015 completed successfully.
+Cloud deployment evidence is not included and must come from the actual IBM Skills Network / IBM Cloud deployment.

@@ -1,0 +1,284 @@
+validate	Set up job	﻿2026-12-07T19:50:36.1925040Z Current runner version: '2.338.2'
+validate	Set up job	2026-12-07T19:50:36.1955836Z ##[group]Runner Image Provisioner
+validate	Set up job	2026-12-07T19:50:36.1956858Z Hosted Compute Agent
+validate	Set up job	2026-12-07T19:50:36.1957478Z Version: 20261111.635
+validate	Set up job	2026-12-07T19:50:36.1958213Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+validate	Set up job	2026-12-07T19:50:36.1959153Z Build Date: 2026-11-11T01:49:01Z
+validate	Set up job	2026-12-07T19:50:36.1959991Z Worker ID: {7e9026e5-b988-4d6c-a419-6835a7331a4a}
+validate	Set up job	2026-12-07T19:50:36.1960822Z Region: northcentralus
+validate	Set up job	2026-12-07T19:50:36.1961476Z Cloud: Azure
+validate	Set up job	2026-12-07T19:50:36.1962185Z ##[endgroup]
+validate	Set up job	2026-12-07T19:50:36.1964227Z ##[group]Operating System
+validate	Set up job	2026-12-07T19:50:36.1964958Z Ubuntu
+validate	Set up job	2026-12-07T19:50:36.1965706Z 26.04.1
+validate	Set up job	2026-12-07T19:50:36.1966349Z LTS
+validate	Set up job	2026-12-07T19:50:36.1967021Z ##[endgroup]
+validate	Set up job	2026-12-07T19:50:36.1967690Z ##[group]Runner Image
+validate	Set up job	2026-12-07T19:50:36.1968557Z Image: ubuntu-26.04
+validate	Set up job	2026-12-07T19:50:36.1969336Z Version: 20261129.15.1
+validate	Set up job	2026-12-07T19:50:36.1970551Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+validate	Set up job	2026-12-07T19:50:36.1972297Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+validate	Set up job	2026-12-07T19:50:36.1973607Z ##[endgroup]
+validate	Set up job	2026-12-07T19:50:36.1974844Z ##[group]GITHUB_TOKEN Permissions
+validate	Set up job	2026-12-07T19:50:36.1977734Z Contents: read
+validate	Set up job	2026-12-07T19:50:36.1978343Z Metadata: read
+validate	Set up job	2026-12-07T19:50:36.1978876Z Packages: read
+validate	Set up job	2026-12-07T19:50:36.1979525Z ##[endgroup]
+validate	Set up job	2026-12-07T19:50:36.1982057Z Secret source: Actions
+validate	Set up job	2026-12-07T19:50:36.1982947Z Cache mode: write
+validate	Set up job	2026-12-07T19:50:36.1983903Z Prepare workflow directory
+validate	Set up job	2026-12-07T19:50:36.2311044Z Prepare all required actions
+validate	Set up job	2026-12-07T19:50:36.2382115Z Getting action download info
+validate	Set up job	2026-12-07T19:50:36.4771294Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+validate	Set up job	2026-12-07T19:50:36.5610340Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+validate	Set up job	2026-12-07T19:50:36.6137657Z Download action repository 'actions/setup-node@v4' (SHA:49933ea5288caeca8642d1e84afbd3f7d6820020)
+validate	Set up job	2026-12-07T19:50:36.9561484Z Complete job name: validate
+validate	Run actions/checkout@v4	﻿2026-12-07T19:50:37.0353274Z ##[group]Run actions/checkout@v4
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0354196Z with:
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0354817Z   repository: m-naeem66622/xrwvm-fullstack_developer_capstone
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0359170Z   token: ***
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0359688Z   ssh-strict: true
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0360182Z   ssh-user: git
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0360703Z   persist-credentials: true
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0361236Z   clean: true
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0361749Z   sparse-checkout-cone-mode: true
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0362380Z   fetch-depth: 1
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0362858Z   fetch-tags: false
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0363366Z   show-progress: true
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0363860Z   lfs: false
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0364335Z   submodules: false
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0364869Z   set-safe-directory: true
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0365420Z   allow-unsafe-pr-checkout: false
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.0366344Z ##[endgroup]
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2864068Z Syncing repository: m-naeem66622/xrwvm-fullstack_developer_capstone
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2866679Z ##[group]Getting Git version info
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2868009Z Working directory is '/home/runner/work/xrwvm-fullstack_developer_capstone/xrwvm-fullstack_developer_capstone'
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2869917Z [command]/usr/bin/git version
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2885893Z git version 2.56.1
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2904581Z ##[endgroup]
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2919990Z Temporarily overriding HOME='/home/runner/work/_temp/d070d724-993e-4ffd-b071-7e9f3daea96b' before making global git config changes
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2922085Z Adding repository directory to the temporary git global config as a safe directory
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2928211Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/xrwvm-fullstack_developer_capstone/xrwvm-fullstack_developer_capstone
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2987447Z Deleting the contents of '/home/runner/work/xrwvm-fullstack_developer_capstone/xrwvm-fullstack_developer_capstone'
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2990850Z ##[group]Initializing the repository
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.2996536Z [command]/usr/bin/git init /home/runner/work/xrwvm-fullstack_developer_capstone/xrwvm-fullstack_developer_capstone
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3091007Z hint: Using 'master' as the name for the initial branch. This default branch name
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3092318Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3093295Z hint: to use in all of your new repositories, which will suppress this warning,
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3094426Z hint: call:
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3094957Z hint:
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3095734Z hint: 	git config --global init.defaultBranch <name>
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3096674Z hint:
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3097301Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3099290Z hint: 'development'. The just-created branch can be renamed via this command:
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3100525Z hint:
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3101100Z hint: 	git branch -m <name>
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3101686Z hint:
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3102355Z hint: Disable this message with "git config set advice.defaultBranchName false"
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3104366Z Initialized empty Git repository in /home/runner/work/xrwvm-fullstack_developer_capstone/xrwvm-fullstack_developer_capstone/.git/
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3117854Z [command]/usr/bin/git remote add origin https://github.com/m-naeem66622/xrwvm-fullstack_developer_capstone
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3168314Z ##[endgroup]
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3169630Z ##[group]Disabling automatic garbage collection
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3171309Z [command]/usr/bin/git config --local gc.auto 0
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3204792Z ##[endgroup]
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3205884Z ##[group]Setting up auth
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3212785Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3258961Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3693653Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3734823Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.3990331Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.4023650Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.4243893Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.4419736Z ##[endgroup]
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.4420699Z ##[group]Fetching the repository
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.4430740Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +44e83cd4e1c2b96a38e2ef230eb6ff2fc88c4425:refs/remotes/origin/main
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8480188Z From https://github.com/m-naeem66622/xrwvm-fullstack_developer_capstone
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8482373Z  * [new ref]         44e83cd4e1c2b96a38e2ef230eb6ff2fc88c4425 -> origin/main
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8491969Z ##[endgroup]
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8493233Z ##[group]Determining the checkout info
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8494166Z ##[endgroup]
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8494842Z [command]/usr/bin/git sparse-checkout disable
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8553742Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8587326Z ##[group]Checking out the ref
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8592721Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8796564Z Switched to a new branch 'main'
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8801246Z branch 'main' set up to track 'origin/main'.
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8809032Z ##[endgroup]
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8850265Z [command]/usr/bin/git log -1 --format=%H
+validate	Run actions/checkout@v4	2026-12-07T19:50:37.8869937Z 44e83cd4e1c2b96a38e2ef230eb6ff2fc88c4425
+validate	Run actions/setup-python@v5	﻿2026-12-07T19:50:37.9243144Z ##[group]Run actions/setup-python@v5
+validate	Run actions/setup-python@v5	2026-12-07T19:50:37.9244500Z with:
+validate	Run actions/setup-python@v5	2026-12-07T19:50:37.9245464Z   python-version: 3.11
+validate	Run actions/setup-python@v5	2026-12-07T19:50:37.9246747Z   check-latest: false
+validate	Run actions/setup-python@v5	2026-12-07T19:50:37.9257060Z   token: ***
+validate	Run actions/setup-python@v5	2026-12-07T19:50:37.9258197Z   update-environment: true
+validate	Run actions/setup-python@v5	2026-12-07T19:50:37.9259391Z   allow-prereleases: false
+validate	Run actions/setup-python@v5	2026-12-07T19:50:37.9260563Z   freethreaded: false
+validate	Run actions/setup-python@v5	2026-12-07T19:50:37.9261630Z ##[endgroup]
+validate	Run actions/setup-python@v5	2026-12-07T19:50:38.0639263Z ##[group]Installed versions
+validate	Run actions/setup-python@v5	2026-12-07T19:50:38.0780959Z (node:2385) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+validate	Run actions/setup-python@v5	2026-12-07T19:50:38.0784604Z (Use `node --trace-deprecation ...` to show where the warning was created)
+validate	Run actions/setup-python@v5	2026-12-07T19:50:38.0786826Z Successfully set up CPython (3.11.18)
+validate	Run actions/setup-python@v5	2026-12-07T19:50:38.0789212Z ##[endgroup]
+validate	Run actions/setup-node@v4	﻿2026-12-07T19:50:38.1142683Z ##[group]Run actions/setup-node@v4
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1144488Z with:
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1145830Z   node-version: 18
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1147216Z   always-auth: false
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1148571Z   check-latest: false
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1159197Z   token: ***
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1160571Z env:
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1162124Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1164802Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1167431Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1169847Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1173478Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1177440Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.1179508Z ##[endgroup]
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.2636618Z Attempting to download 18...
+validate	Run actions/setup-node@v4	2026-12-07T19:50:38.2783131Z (node:2393) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+validate	Run actions/setup-node@v4	2026-12-07T19:50:39.0003790Z (Use `node --trace-deprecation ...` to show where the warning was created)
+validate	Run actions/setup-node@v4	2026-12-07T19:50:39.0083312Z Acquiring 18.20.8 - x64 from https://github.com/actions/node-versions/releases/download/18.20.8-14110393767/node-18.20.8-linux-x64.tar.gz
+validate	Run actions/setup-node@v4	2026-12-07T19:50:39.3848083Z Extracting ...
+validate	Run actions/setup-node@v4	2026-12-07T19:50:39.3951511Z [command]/usr/bin/tar xz --strip 1 --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/b9f07ad2-6212-4a17-ad49-7789d007f3b4 -f /home/runner/work/_temp/05f10ce9-05cc-430e-af50-9f1330dcda0c
+validate	Run actions/setup-node@v4	2026-12-07T19:50:40.0275837Z Adding to the cache ...
+validate	Run actions/setup-node@v4	2026-12-07T19:50:42.0542929Z ##[group]Environment details
+validate	Run actions/setup-node@v4	2026-12-07T19:50:42.2868272Z node: v18.20.8
+validate	Run actions/setup-node@v4	2026-12-07T19:50:42.2868962Z npm: 10.8.2
+validate	Run actions/setup-node@v4	2026-12-07T19:50:42.2869333Z yarn: 1.22.22
+validate	Run actions/setup-node@v4	2026-12-07T19:50:42.2870142Z ##[endgroup]
+validate	Validate Python syntax	﻿2026-12-07T19:50:42.3093785Z ##[group]Run python -m compileall -q server/djangoapp server/djangoproj
+validate	Validate Python syntax	2026-12-07T19:50:42.3094593Z [36;1mpython -m compileall -q server/djangoapp server/djangoproj[0m
+validate	Validate Python syntax	2026-12-07T19:50:42.3241777Z shell: /usr/bin/bash -e {0}
+validate	Validate Python syntax	2026-12-07T19:50:42.3242268Z env:
+validate	Validate Python syntax	2026-12-07T19:50:42.3242765Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Validate Python syntax	2026-12-07T19:50:42.3243323Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+validate	Validate Python syntax	2026-12-07T19:50:42.3243828Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Validate Python syntax	2026-12-07T19:50:42.3244337Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Validate Python syntax	2026-12-07T19:50:42.3244779Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Validate Python syntax	2026-12-07T19:50:42.3245242Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+validate	Validate Python syntax	2026-12-07T19:50:42.3245821Z ##[endgroup]
+validate	Validate Node syntax	﻿2026-12-07T19:50:43.1479653Z ##[group]Run node --check server/database/app.js
+validate	Validate Node syntax	2026-12-07T19:50:43.1480147Z [36;1mnode --check server/database/app.js[0m
+validate	Validate Node syntax	2026-12-07T19:50:43.1503102Z shell: /usr/bin/bash -e {0}
+validate	Validate Node syntax	2026-12-07T19:50:43.1503524Z env:
+validate	Validate Node syntax	2026-12-07T19:50:43.1503888Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Validate Node syntax	2026-12-07T19:50:43.1504614Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+validate	Validate Node syntax	2026-12-07T19:50:43.1505118Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Validate Node syntax	2026-12-07T19:50:43.1505763Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Validate Node syntax	2026-12-07T19:50:43.1506242Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Validate Node syntax	2026-12-07T19:50:43.1506682Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+validate	Validate Node syntax	2026-12-07T19:50:43.1507066Z ##[endgroup]
+validate	Install frontend dependencies	﻿2026-12-07T19:50:43.1822992Z ##[group]Run npm ci
+validate	Install frontend dependencies	2026-12-07T19:50:43.1823385Z [36;1mnpm ci[0m
+validate	Install frontend dependencies	2026-12-07T19:50:43.1846261Z shell: /usr/bin/bash -e {0}
+validate	Install frontend dependencies	2026-12-07T19:50:43.1846629Z env:
+validate	Install frontend dependencies	2026-12-07T19:50:43.1847050Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Install frontend dependencies	2026-12-07T19:50:43.1847551Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+validate	Install frontend dependencies	2026-12-07T19:50:43.1848113Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Install frontend dependencies	2026-12-07T19:50:43.1848602Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Install frontend dependencies	2026-12-07T19:50:43.1849047Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Install frontend dependencies	2026-12-07T19:50:43.1849514Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+validate	Install frontend dependencies	2026-12-07T19:50:43.1849905Z ##[endgroup]
+validate	Install frontend dependencies	2026-12-07T19:50:46.7273600Z npm warn deprecated w3c-hr-time@1.0.2: Use your platform's native performance.now() and performance.timeOrigin.
+validate	Install frontend dependencies	2026-12-07T19:50:47.0624529Z npm warn deprecated stable@0.1.8: Modern JS already guarantees Array#sort() is a stable sort, so this library is deprecated. See the compatibility table on MDN: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort#browser_compatibility
+validate	Install frontend dependencies	2026-12-07T19:50:47.1195904Z npm warn deprecated sourcemap-codec@1.4.8: Please use @jridgewell/sourcemap-codec instead
+validate	Install frontend dependencies	2026-12-07T19:50:47.2333774Z npm warn deprecated rollup-plugin-terser@7.0.2: This package has been deprecated and is no longer maintained. Please use @rollup/plugin-terser
+validate	Install frontend dependencies	2026-12-07T19:50:47.6278598Z npm warn deprecated workbox-cacheable-response@6.6.0: workbox-background-sync@6.6.0
+validate	Install frontend dependencies	2026-12-07T19:50:50.0645859Z npm warn deprecated svgo@1.3.2: This SVGO version is no longer supported. Upgrade to v2.x.x.
+validate	Install frontend dependencies	2026-12-07T19:50:50.7213354Z npm warn deprecated @babel/plugin-proposal-optional-chaining@7.21.0: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-optional-chaining instead.
+validate	Install frontend dependencies	2026-12-07T19:50:50.7216813Z npm warn deprecated @babel/plugin-proposal-private-methods@7.18.6: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-private-methods instead.
+validate	Install frontend dependencies	2026-12-07T19:50:50.7220088Z npm warn deprecated @babel/plugin-proposal-private-property-in-object@7.21.11: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-private-property-in-object instead.
+validate	Install frontend dependencies	2026-12-07T19:50:50.7710245Z npm warn deprecated @babel/plugin-proposal-nullish-coalescing-operator@7.18.6: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-nullish-coalescing-operator instead.
+validate	Install frontend dependencies	2026-12-07T19:50:50.7713674Z npm warn deprecated @babel/plugin-proposal-numeric-separator@7.18.6: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-numeric-separator instead.
+validate	Install frontend dependencies	2026-12-07T19:50:50.7718646Z npm warn deprecated @babel/plugin-proposal-class-properties@7.18.6: This proposal has been merged to the ECMAScript standard and thus this plugin is no longer maintained. Please use @babel/plugin-transform-class-properties instead.
+validate	Install frontend dependencies	2026-12-07T19:51:39.3292055Z 
+validate	Install frontend dependencies	2026-12-07T19:51:39.3293284Z added 1534 packages, and audited 1535 packages in 56s
+validate	Install frontend dependencies	2026-12-07T19:51:39.3293959Z 
+validate	Install frontend dependencies	2026-12-07T19:51:39.3294239Z 246 packages are looking for funding
+validate	Install frontend dependencies	2026-12-07T19:51:39.3295184Z   run `npm fund` for details
+validate	Install frontend dependencies	2026-12-07T19:51:39.6833087Z 
+validate	Install frontend dependencies	2026-12-07T19:51:39.6834573Z 107 vulnerabilities (9 low, 57 moderate, 36 high, 5 critical)
+validate	Install frontend dependencies	2026-12-07T19:51:39.6835258Z 
+validate	Install frontend dependencies	2026-12-07T19:51:39.6836193Z To address issues that do not require attention, run:
+validate	Install frontend dependencies	2026-12-07T19:51:39.6837102Z   npm audit fix
+validate	Install frontend dependencies	2026-12-07T19:51:39.6837386Z 
+validate	Install frontend dependencies	2026-12-07T19:51:39.6837796Z To address all issues (including breaking changes), run:
+validate	Install frontend dependencies	2026-12-07T19:51:39.6838544Z   npm audit fix --force
+validate	Install frontend dependencies	2026-12-07T19:51:39.6838779Z 
+validate	Install frontend dependencies	2026-12-07T19:51:39.6839689Z Run `npm audit` for details.
+validate	Build React application	﻿2026-12-07T19:51:39.7191717Z ##[group]Run npm run build
+validate	Build React application	2026-12-07T19:51:39.7192124Z [36;1mnpm run build[0m
+validate	Build React application	2026-12-07T19:51:39.7214970Z shell: /usr/bin/bash -e {0}
+validate	Build React application	2026-12-07T19:51:39.7215413Z env:
+validate	Build React application	2026-12-07T19:51:39.7216291Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Build React application	2026-12-07T19:51:39.7216861Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+validate	Build React application	2026-12-07T19:51:39.7217983Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Build React application	2026-12-07T19:51:39.7218486Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Build React application	2026-12-07T19:51:39.7219518Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+validate	Build React application	2026-12-07T19:51:39.7220013Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+validate	Build React application	2026-12-07T19:51:39.7220457Z   CI: false
+validate	Build React application	2026-12-07T19:51:39.7220790Z ##[endgroup]
+validate	Build React application	2026-12-07T19:51:40.0260611Z 
+validate	Build React application	2026-12-07T19:51:40.0261485Z > cars-dealership-frontend@1.0.0 build
+validate	Build React application	2026-12-07T19:51:40.0262074Z > react-scripts build
+validate	Build React application	2026-12-07T19:51:40.0262473Z 
+validate	Build React application	2026-12-07T19:51:41.0735312Z Creating an optimized production build...
+validate	Build React application	2026-12-07T19:51:41.1680750Z Browserslist: caniuse-lite is outdated. Please run:
+validate	Build React application	2026-12-07T19:51:41.1681430Z   npx update-browserslist-db@latest
+validate	Build React application	2026-12-07T19:51:41.1682004Z   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+validate	Build React application	2026-12-07T19:51:47.0187715Z Browserslist: caniuse-lite is outdated. Please run:
+validate	Build React application	2026-12-07T19:51:47.0188435Z   npx update-browserslist-db@latest
+validate	Build React application	2026-12-07T19:51:47.0189142Z   Why you should do it regularly: https://github.com/browserslist/update-db#readme
+validate	Build React application	2026-12-07T19:51:48.1007136Z Compiled with warnings.
+validate	Build React application	2026-12-07T19:51:48.1007790Z 
+validate	Build React application	2026-12-07T19:51:48.1008020Z Warning
+validate	Build React application	2026-12-07T19:51:48.1009180Z (6:27710) autoprefixer: Replace color-adjust to print-color-adjust. The color-adjust shorthand is currently deprecated.
+validate	Build React application	2026-12-07T19:51:48.1009886Z 
+validate	Build React application	2026-12-07T19:51:48.1010305Z Search for the keywords to learn more about each warning.
+validate	Build React application	2026-12-07T19:51:48.1011134Z To ignore, add // eslint-disable-next-line to the line before.
+validate	Build React application	2026-12-07T19:51:48.1011689Z 
+validate	Build React application	2026-12-07T19:51:48.1011916Z File sizes after gzip:
+validate	Build React application	2026-12-07T19:51:48.1012195Z 
+validate	Build React application	2026-12-07T19:51:48.1136970Z   54.74 kB  build/static/js/main.8619b39f.js
+validate	Build React application	2026-12-07T19:51:48.1137763Z   23.78 kB  build/static/css/main.2cfbdfbd.css
+validate	Build React application	2026-12-07T19:51:48.1137997Z 
+validate	Build React application	2026-12-07T19:51:48.1139798Z The project was built assuming it is hosted at /.
+validate	Build React application	2026-12-07T19:51:48.1140823Z You can control this with the homepage field in your package.json.
+validate	Build React application	2026-12-07T19:51:48.1141285Z 
+validate	Build React application	2026-12-07T19:51:48.1141608Z The build folder is ready to be deployed.
+validate	Build React application	2026-12-07T19:51:48.1142283Z You may serve it with a static server:
+validate	Build React application	2026-12-07T19:51:48.1142702Z 
+validate	Build React application	2026-12-07T19:51:48.1142965Z   npm install -g serve
+validate	Build React application	2026-12-07T19:51:48.1143404Z   serve -s build
+validate	Build React application	2026-12-07T19:51:48.1143630Z 
+validate	Build React application	2026-12-07T19:51:48.1143955Z Find out more about deployment here:
+validate	Build React application	2026-12-07T19:51:48.1144336Z 
+validate	Build React application	2026-12-07T19:51:48.1144558Z   https://cra.link/deployment
+validate	Build React application	2026-12-07T19:51:48.1144936Z 
+validate	Build React application	2026-12-07T19:51:48.1506303Z npm notice
+validate	Build React application	2026-12-07T19:51:48.1507158Z npm notice New major version of npm available! 10.8.2 -> 12.2.3
+validate	Build React application	2026-12-07T19:51:48.1513513Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+validate	Build React application	2026-12-07T19:51:48.1514195Z npm notice To update run: npm install -g npm@12.2.3
+validate	Build React application	2026-12-07T19:51:48.1514777Z npm notice
+validate	Post Run actions/setup-node@v4	﻿2026-12-07T19:51:48.1662097Z Post job cleanup.
+validate	Post Run actions/setup-node@v4	2026-12-07T19:51:48.2888119Z (node:2527) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+validate	Post Run actions/setup-node@v4	2026-12-07T19:51:48.2889929Z (Use `node --trace-deprecation ...` to show where the warning was created)
+validate	Post Run actions/setup-python@v5	﻿2026-12-07T19:51:48.3046845Z Post job cleanup.
+validate	Post Run actions/setup-python@v5	2026-12-07T19:51:48.4295720Z (node:2535) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+validate	Post Run actions/setup-python@v5	2026-12-07T19:51:48.4297123Z (Use `node --trace-deprecation ...` to show where the warning was created)
+validate	Post Run actions/checkout@v4	﻿2026-12-07T19:51:48.4502235Z Post job cleanup.
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.5411410Z [command]/usr/bin/git version
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.5458599Z git version 2.56.1
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.5501611Z Temporarily overriding HOME='/home/runner/work/_temp/743bf641-47b8-4a3e-81ee-72c61020c8b5' before making global git config changes
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.5502882Z Adding repository directory to the temporary git global config as a safe directory
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.5508965Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/xrwvm-fullstack_developer_capstone/xrwvm-fullstack_developer_capstone
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.5552732Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.5604932Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.5977012Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.6011242Z http.https://github.com/.extraheader
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.6032689Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.6092112Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.6384440Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+validate	Post Run actions/checkout@v4	2026-12-07T19:51:48.6446065Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+validate	Complete job	﻿2026-12-07T19:51:48.6902124Z Cleaning up orphan processes
+validate	Complete job	2026-12-07T19:51:48.7245297Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-node@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
