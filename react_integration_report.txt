@@ -1,7 +1,10 @@
 React and Django integration validation
-2026-12-07T23:49:17+05:00
-JavaScript bundle URL: /static/js/main.8619b39f.js
-JavaScript bundle bytes: 171484
-React routes: / /dealers /login /register /dealer/1 /postreview/1
-Backend APIs: Django dealers, Django cars, Express health, Flask sentiment
+2026-12-08T00:01:00+05:00
+Permanent Django SPA URL patterns: passed
+React routes tested: / /dealers /login /register /dealer/15 /postreview/15
+Each React route served index.html and a working production JavaScript bundle
+About and Contact pages: HTTP 200
+Django dealers and cars APIs: passed
+Express health API: passed
+Flask sentiment API: passed
 Django system check: passed
