@@ -1,3 +1,10 @@
 .table { background:white; }
 .review_panel { background:white; border:1px solid #ddd; border-radius:8px; padding:1rem; margin:1rem 0; }
 .reviews_panel { margin-top:2rem; }
+
+.sentiment-icon {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: inline-block;
+}
