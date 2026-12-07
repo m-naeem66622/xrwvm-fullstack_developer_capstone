@@ -3,15 +3,32 @@ services:
     image: mongo:6
     ports: ["27017:27017"]
     volumes: [mongo_data:/data/db]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
   database_api:
     build: ./database
     ports: ["3030:3030"]
     environment:
       MONGO_URL: mongodb://mongo_db:27017/dealershipsDB
-    depends_on: [mongo_db]
+    depends_on:
+      mongo_db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "require('http').get('http://127.0.0.1:3030/health', r => process.exit(r.statusCode === 200 ? 0 : 1)).on('error', () => process.exit(1))"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
   sentiment:
     build: ./djangoapp/microservices
     ports: ["5050:5050"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5050/', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
   django:
     build: .
     ports: ["8000:8000"]
@@ -19,6 +36,10 @@ services:
       backend_url: http://database_api:3030
       sentiment_analyzer_url: http://sentiment:5050
       DJANGO_ALLOWED_HOSTS: "*"
-    depends_on: [database_api, sentiment]
+    depends_on:
+      database_api:
+        condition: service_healthy
+      sentiment:
+        condition: service_healthy
 volumes:
   mongo_data:

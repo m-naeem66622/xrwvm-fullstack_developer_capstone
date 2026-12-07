@@ -18,11 +18,13 @@ const Dealerships = require('./dealership');
 
 mongoose.connect(process.env.MONGO_URL || 'mongodb://127.0.0.1:27017/dealershipsDB')
   .then(async () => {
-    await Reviews.deleteMany({});
-    await Reviews.insertMany(reviewsData.reviews || []);
-    await Dealerships.deleteMany({});
-    await Dealerships.insertMany(dealershipsData.dealerships || []);
-    console.log('MongoDB connected and dealership seed data loaded');
+    if (await Reviews.countDocuments() === 0) {
+      await Reviews.insertMany(reviewsData.reviews || []);
+    }
+    if (await Dealerships.countDocuments() === 0) {
+      await Dealerships.insertMany(dealershipsData.dealerships || []);
+    }
+    console.log('MongoDB connected; seed data initialized only for empty collections');
   })
   .catch(err => console.error('MongoDB connection/seed error:', err.message));
 
