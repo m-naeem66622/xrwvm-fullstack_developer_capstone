@@ -1,17 +1,15 @@
 Cars Dealership Capstone: logoutuser
-Command: curl -i -b session-cookie.txt http://127.0.0.1:8000/djangoapp/logout
-
+Command: curl -i http://127.0.0.1:8000/djangoapp/logout
 HTTP/1.1 200 OK
 Server: gunicorn
-Date: Mon, 07 Dec 2026 19:41:34 GMT
+Date: Mon, 07 Dec 2026 23:33:54 GMT
 Connection: close
 Content-Type: application/json
 X-Frame-Options: DENY
-Content-Length: 24
+Content-Length: 40
 Vary: Cookie
 X-Content-Type-Options: nosniff
 Referrer-Policy: same-origin
 Cross-Origin-Opener-Policy: same-origin
-Set-Cookie: sessionid=""; expires=Thu, 01 Jan 1970 00:00:00 GMT; Max-Age=0; Path=/; SameSite=Lax
 
-{"status": "Logged out"}
+{"userName": "", "status": "Logged out"}
