@@ -1,0 +1,9 @@
+Cars Dealership API evidence generation
+2026-12-08T00:41:36+05:00
+Login and logout: passed
+Dealer reviews, all dealers, dealer by ID, Kansas dealers: passed
+Car makes and car models: passed
+Sentiment analysis for Fantastic services: passed
+Django system check: passed
+Admin username: admin
+Password: not stored in evidence files

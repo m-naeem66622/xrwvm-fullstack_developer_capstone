@@ -14,4 +14,6 @@ urlpatterns = [
     path('reviews/dealer/<int:dealer_id>', views.get_dealer_reviews, name='dealer_reviews'),
     path('add_review', views.add_review, name='add_review'),
     path('get_cars', views.get_cars, name='get_cars'),
+    path('get_carmakes', views.get_carmakes, name='get_carmakes'),
+    path('get_carmodels', views.get_carmodels, name='get_carmodels'),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

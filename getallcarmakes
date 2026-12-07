@@ -1,0 +1,15 @@
+Cars Dealership Capstone: getallcarmakes
+Command: curl -i 'http://127.0.0.1:8000/djangoapp/get_carmakes'
+
+HTTP/1.1 200 OK
+Server: gunicorn
+Date: Mon, 07 Dec 2026 19:41:34 GMT
+Connection: close
+Content-Type: application/json
+X-Frame-Options: DENY
+Content-Length: 338
+X-Content-Type-Options: nosniff
+Referrer-Policy: same-origin
+Cross-Origin-Opener-Policy: same-origin
+
+{"status": 200, "CarMakes": [{"id": 5, "name": "BMW", "description": "BMW vehicles"}, {"id": 4, "name": "Chevrolet", "description": "Chevrolet vehicles"}, {"id": 3, "name": "Ford", "description": "Ford vehicles"}, {"id": 2, "name": "Honda", "description": "Honda vehicles"}, {"id": 1, "name": "Toyota", "description": "Toyota vehicles"}]}

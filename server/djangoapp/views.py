@@ -94,3 +94,18 @@ def add_review(request):
     if isinstance(saved, dict) and saved.get('error'):
         return JsonResponse({'status': 502, 'error': saved['error']}, status=502)
     return JsonResponse({'status': 200, 'review': saved, 'sentiment': sentiment})
+
+
+@require_GET
+def get_carmakes(request):
+    makes = list(CarMake.objects.order_by('name').values('id', 'name', 'description'))
+    return JsonResponse({'status': 200, 'CarMakes': makes})
+
+
+@require_GET
+def get_carmodels(request):
+    models = list(
+        CarModel.objects.select_related('make').order_by('make__name', 'name', 'year')
+        .values('id', 'name', 'year', 'type', 'make__id', 'make__name')
+    )
+    return JsonResponse({'status': 200, 'CarModels': models})
