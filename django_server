@@ -1,0 +1,9 @@
+Performing system checks...
+
+System check identified no issues (0 silenced).
+December 08, 2026 - 02:04:31
+Django version 5.0.14, using settings 'djangoproj.settings'
+Starting development server at http://127.0.0.1:8002/
+Quit the server with CONTROL-C.
+
+[08/Dec/2026 02:04:32] "GET / HTTP/1.1" 200 652

@@ -1,4 +1,8 @@
 Cars Dealership Logout Evidence
-URL: http://127.0.0.1:8001/djangoapp/logout
+URL: http://127.0.0.1:8002/djangoapp/logout
+Method: GET
+Command:
+curl -i -sS -b "$COOKIE_JAR" -c "$COOKIE_JAR" -X GET "$BASE_URL/djangoapp/logout"
 HTTP_STATUS: 200
+Response:
 {"userName": "", "status": "Logged out"}

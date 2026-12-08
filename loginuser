@@ -1,5 +1,12 @@
 Cars Dealership Login Evidence
-URL: http://127.0.0.1:8001/djangoapp/login
-Username: m-naeem66622
+URL: http://127.0.0.1:8002/djangoapp/login
+Method: POST
+Command (credentials are entered interactively and are not stored in this file):
+curl -i -sS -c "$COOKIE_JAR" \
+  -H 'Content-Type: application/json' \
+  -X POST \
+  -d "{\"userName\":\"${CAPSTONE_USER}\",\"password\":\"${CAPSTONE_PASSWORD}\"}" \
+  "$BASE_URL/djangoapp/login"
 HTTP_STATUS: 200
+Response:
 {"userName": "m-naeem66622", "status": "Authenticated"}
