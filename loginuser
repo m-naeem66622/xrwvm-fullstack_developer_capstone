@@ -1,18 +1,5 @@
-Cars Dealership Capstone: loginuser
-Command: curl -i -X POST http://127.0.0.1:8000/djangoapp/login -H 'Content-Type: application/json' -d '{"userName":"admin","password":"[REDACTED]"}'
-
-HTTP/1.1 200 OK
-Server: gunicorn
-Date: Mon, 07 Dec 2026 19:41:34 GMT
-Connection: close
-Content-Type: application/json
-X-Frame-Options: DENY
-Vary: Cookie
-Content-Length: 48
-X-Content-Type-Options: nosniff
-Referrer-Policy: same-origin
-Cross-Origin-Opener-Policy: same-origin
-Set-Cookie: csrftoken=4ZQFwuxdJmbqouURSgwtYyIM3LuIURSM; expires=Mon, 06 Dec 2027 19:41:34 GMT; Max-Age=31449600; Path=/; SameSite=Lax
-Set-Cookie: sessionid=jeh5xe8hqw9jw3lac8ka9n0g6nka1k6i; expires=Mon, 21 Dec 2026 19:41:34 GMT; HttpOnly; Max-Age=1209600; Path=/; SameSite=Lax
-
-{"userName": "admin", "status": "Authenticated"}
+Cars Dealership Login Evidence
+URL: http://127.0.0.1:8001/djangoapp/login
+Username: m-naeem66622
+HTTP_STATUS: 200
+{"userName": "m-naeem66622", "status": "Authenticated"}

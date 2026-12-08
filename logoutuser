@@ -1,15 +1,4 @@
-Cars Dealership Capstone: logoutuser
-Command: curl -i http://127.0.0.1:8000/djangoapp/logout
-HTTP/1.1 200 OK
-Server: gunicorn
-Date: Mon, 07 Dec 2026 23:33:54 GMT
-Connection: close
-Content-Type: application/json
-X-Frame-Options: DENY
-Content-Length: 40
-Vary: Cookie
-X-Content-Type-Options: nosniff
-Referrer-Policy: same-origin
-Cross-Origin-Opener-Policy: same-origin
-
+Cars Dealership Logout Evidence
+URL: http://127.0.0.1:8001/djangoapp/logout
+HTTP_STATUS: 200
 {"userName": "", "status": "Logged out"}

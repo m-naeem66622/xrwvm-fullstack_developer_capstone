@@ -1,15 +1,5 @@
 Cars Dealership Capstone: getdealersbyState
 Command: curl -i 'http://127.0.0.1:8000/djangoapp/get_dealers/Kansas'
 
-HTTP/1.1 200 OK
-Server: gunicorn
-Date: Mon, 07 Dec 2026 19:41:34 GMT
-Connection: close
-Content-Type: application/json
-X-Frame-Options: DENY
-Content-Length: 271
-X-Content-Type-Options: nosniff
-Referrer-Policy: same-origin
-Cross-Origin-Opener-Policy: same-origin
-
+HTTP_STATUS: 200
 {"status": 200, "dealers": [{"_id": "6b16fae7bd27efe8f81b60c6", "id": 8, "city": "Topeka", "state": "Kansas", "address": "288 Larry Place", "zip": "66642", "lat": "39.0429", "long": "-95.7697", "short_name": "Bytecard", "full_name": "Bytecard Car Dealership", "__v": 0}]}

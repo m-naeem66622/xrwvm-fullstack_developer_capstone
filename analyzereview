@@ -1,11 +1,5 @@
 Cars Dealership Capstone: analyzereview
 Command: curl -i 'http://127.0.0.1:5050/analyze/Fantastic%20services'
 
-HTTP/1.1 200 OK
-Server: gunicorn
-Date: Mon, 07 Dec 2026 19:41:34 GMT
-Connection: close
-Content-Type: application/json
-Content-Length: 88
-
+HTTP_STATUS: 200
 {"scores":{"compound":0.5574,"neg":0.0,"neu":0.217,"pos":0.783},"sentiment":"positive"}
