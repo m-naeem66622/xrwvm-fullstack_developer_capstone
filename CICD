@@ -1,42 +1,44 @@
 GitHub Actions workflow: Capstone CI
 Repository: m-naeem66622/xrwvm-fullstack_developer_capstone
-Run: 47945595550
-Run URL: https://github.com/m-naeem66622/xrwvm-fullstack_developer_capstone/actions/runs/47945595550
-Commit: bd211348e9be88bef7e945daef62fd53aa7e67ad
-Overall status: completed
-Overall conclusion: SUCCESS
+Workflow run: #14
+Run ID: 47963069466
+Run URL: https://github.com/m-naeem66622/xrwvm-fullstack_developer_capstone/actions/runs/47963069466
+Trigger: push
+Branch: main
+Commit: 79cd075777dcacab8634ce8d6cd5676ff88ac095
+Commit message: Complete capstone rubric evidence and Django migrations
 
-JOB: Lint Python Files
-Job status: completed
-Job conclusion: SUCCESS
+OVERALL RESULT
+Status: completed
+Conclusion: SUCCESS
+
+JOB 1: Lint Python Files
+Status: completed
+Conclusion: SUCCESS
 Steps:
   Set up job: SUCCESS
   Checkout repository: SUCCESS
   Set up Python: SUCCESS
   Install Dependencies: SUCCESS
-    python -m pip install --upgrade pip flake8
   Run Linter: SUCCESS
-    flake8 server/djangoapp server/djangoproj --count --select=E9,F63,F7,F82 --show-source --statistics
   Post Set up Python: SUCCESS
   Post Checkout repository: SUCCESS
   Complete job: SUCCESS
 
-JOB: Lint JavaScript Files
-Job status: completed
-Job conclusion: SUCCESS
+JOB 2: Lint JavaScript Files
+Status: completed
+Conclusion: SUCCESS
 Steps:
   Set up job: SUCCESS
   Checkout repository: SUCCESS
   Set up Node.js: SUCCESS
   Install Dependencies: SUCCESS
-    Working directory: server/frontend
-    npm ci
   Run Linter: SUCCESS
-    Working directory: server/frontend
-    npx eslint src --ext .js,.jsx --quiet
   Post Set up Node.js: SUCCESS
   Post Checkout repository: SUCCESS
   Complete job: SUCCESS
 
-Both required lint jobs completed successfully in this same workflow run.
-This summary is based on the actual Actions run and actual job/step statuses.
+FINAL VERIFICATION
+Both required lint jobs completed successfully in workflow run 47963069466.
+The workflow run is associated with commit 79cd075777dcacab8634ce8d6cd5676ff88ac095.
+This evidence records the actual GitHub Actions run and job/step conclusions.
